@@ -1,0 +1,16 @@
+{
+  "name": "wizarding-library",
+  "version": "2.0.0",
+  "description": "A magical library of wizarding books.",
+  "main": "main.js",
+  "scripts": {
+    "start": "npx http-server ."
+  },
+  "dependencies": {
+    "swiper": "^12.1.2"
+  },
+  "devDependencies": {
+    "http-server": "^14.1.1"
+  }
+}
+    
